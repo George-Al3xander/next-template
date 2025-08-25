@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss";
 import { fontFamily } from "tailwindcss/defaultTheme";
 export default {
-    content: ["./src/ui/**/*.{ts,tsx}", "./src/app/**/*.{ts,tsx}"],
+    content: ["./src/**/ui/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}"],
     theme: {
         extend: {
             fontFamily: {
